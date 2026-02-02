@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday!</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; background: #f9f9f9; }
+    h1 { color: #2c3e50; }
+    .banner { margin-top: 50px; font-size: 2em; color: #e74c3c; }
+  </style>
+</head>
+<body>
+  <h1>🎉 Happy Birthday, Brother! 🎉</h1>
+  <p class="banner">Wishing you joy, success, and endless happiness!</p>
+  <p>From Naveed with love 💙</p>
+</body>
+</html>
